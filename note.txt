@@ -1,0 +1,4 @@
+to do:
+think of a new fitting method, 
+normalizing modles in prior makes some models unusable. 
+may be rescale at the fitting stage or ...
