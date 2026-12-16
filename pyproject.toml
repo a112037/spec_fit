@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spec_fit"
+version = "0.1.0"
+description = "Stellar spectrum fitting: model-grid building and MCMC continuum/radial-velocity fitting"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Yu-Kai Lin" },
+]
+keywords = ["astronomy", "spectroscopy", "MCMC", "stellar spectra", "fitting"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+dependencies = [
+    "numpy",
+    "astropy",
+    "scipy",
+    "emcee",
+    "corner",
+    "scienceplots",
+    "matplotlib",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourname/spec_fit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
