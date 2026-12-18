@@ -5,28 +5,27 @@ spectra with an MCMC sampler (continuum matching + radial velocity).
 
 Modules
 -------
-- ``utils``       : small helpers (redshift from radial velocity).
-- ``make_model``  : assemble a model grid FITS from per-model flux files.
-- ``read_model``  : read a model-grid FITS and build an interpolable grid.
-- ``process``     : continuum fitting and MCMC spectral fitting.
+- ``utils``   : small helpers (redshift from radial velocity).
+- ``model``   : build a model-grid FITS from per-model flux files, read a
+  model-grid FITS and build an interpolable grid.
+- ``fitting`` : continuum fitting and MCMC spectral fitting.
 
 The public names are re-exported here for convenience, but each submodule can
-also be imported directly, e.g. ``from process import run_mcmc``.
+also be imported directly, e.g. ``from spec_fit.fitting import run_mcmc``.
 """
 
 from .utils import vrad_to_z
-from .read_model import read_model, build_all_grid
-from .make_model import make_model
-from .process import fit_continuum, run_mcmc, model_interp
+from .model import make_model, read_model, build_all_grid
+from .fitting import fit_continuum, model_interp, run_mcmc
 
 __all__ = [
     "vrad_to_z",
+    "make_model",
     "read_model",
     "build_all_grid",
-    "make_model",
     "fit_continuum",
-    "run_mcmc",
     "model_interp",
+    "run_mcmc",
 ]
 
 __version__ = "0.1.0"
